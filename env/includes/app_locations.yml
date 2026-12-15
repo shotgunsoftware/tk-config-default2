@@ -23,7 +23,7 @@ includes:
 apps.tk-multi-about.location:
   type: app_store
   name: tk-multi-about
-  version: v0.5.2
+  version: v0.5.3
 apps.tk-multi-breakdown.location:
   type: app_store
   name: tk-multi-breakdown
@@ -63,7 +63,7 @@ apps.tk-multi-reviewsubmission.location:
 apps.tk-multi-scenebuilder.location:
   type: app_store
   name: tk-multi-scenebuilder
-  version: v0.1.2
+  version: v0.2.0
 apps.tk-multi-screeningroom.location:
   type: app_store
   name: tk-multi-screeningroom
@@ -83,7 +83,7 @@ apps.tk-multi-snapshot.location:
 apps.tk-multi-workfiles2.location:
   type: app_store
   name: tk-multi-workfiles2
-  version: v0.18.2
+  version: v0.18.3
 apps.tk-multi-devutils.location:
   type: app_store
   name: tk-multi-devutils
@@ -91,7 +91,7 @@ apps.tk-multi-devutils.location:
 apps.tk-multi-bg-publish.location:
   type: app_store
   name: tk-multi-bg-publish
-  version: v0.2.4
+  version: v0.2.5
 apps.tk-shotgun-folders.location:
   type: app_store
   name: tk-shotgun-folders
@@ -103,7 +103,7 @@ apps.tk-shotgun-launchfolder.location:
 apps.tk-shotgun-launchpublish.location:
   type: app_store
   name: tk-shotgun-launchpublish
-  version: v0.7.2
+  version: v0.7.3
 apps.tk-shotgun-launchvredreview.location:
   type: app_store
   name: tk-shotgun-launchvredreview
