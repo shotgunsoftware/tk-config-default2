@@ -31,14 +31,14 @@ settings.tk-multi-reviewsubmission.nuke.shot:
 
 # Maya Playblast
 settings.tk-multi-reviewsubmission.maya:
-  display_name: Playblast to Create
+  display_name: Playblast for Review
   render_media_hook: '{self}/render_media.py:{self}/{engine_name}/render_media.py'
-  submitter_hook: '{self}/submitter_create.py'
+  store_on_disk: false
   location: "@apps.tk-multi-reviewsubmission.location"
 
 # Photoshop Submit for review
 settings.tk-multi-reviewsubmission.photoshop:
   display_name: Send for review
   render_media_hook: '{self}/render_media.py:{self}/{engine_name}/render_media.py'
-  submitter_hook: '{self}/submitter_create.py'
+  store_on_disk: false
   location: "@apps.tk-multi-reviewsubmission.location"

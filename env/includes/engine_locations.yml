@@ -29,10 +29,6 @@ engines.tk-desktop.location:
   type: app_store
   name: tk-desktop
   version: v2.9.0
-engines.tk-desktop2.location:
-  type: app_store
-  name: tk-desktop2
-  version: v1.6.2
 engines.tk-flame.location:
   type: app_store
   name: tk-flame
