@@ -52,7 +52,7 @@ engines.tk-motionbuilder.location:
 engines.tk-nuke.location:
   type: app_store
   name: tk-nuke
-  version: v0.17.1
+  version: v0.17.2
 engines.tk-photoshopcc.location:
   type: app_store
   name: tk-photoshopcc
